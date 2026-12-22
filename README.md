@@ -66,3 +66,15 @@
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=debugwithinimits&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" />
 </p>
+
+---
+
+### Contribution Graph
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/debugwithinimits/debugwithinimits/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/debugwithinimits/debugwithinimits/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/debugwithinimits/debugwithinimits/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>

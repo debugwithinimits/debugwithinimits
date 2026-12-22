@@ -1,0 +1,65 @@
+<svg width="850" height="220" viewBox="0 0 850 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="850" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="850" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58A6FF"/>
+      <stop offset="50%" stop-color="#A371F7"/>
+      <stop offset="100%" stop-color="#3FB950"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 60) rotate(35) scale(260 140)">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 170) rotate(-25) scale(250 130)">
+      <stop offset="0%" stop-color="#A371F7" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#A371F7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#30363D" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Card -->
+  <rect width="850" height="220" rx="16" fill="url(#bgGrad)"/>
+  <rect width="850" height="220" rx="16" fill="url(#grid)"/>
+  <rect width="850" height="220" rx="16" fill="url(#glowLeft)"/>
+  <rect width="850" height="220" rx="16" fill="url(#glowRight)"/>
+  <rect x="0.75" y="0.75" width="848.5" height="218.5" rx="15.25" stroke="#30363D" stroke-width="1.5"/>
+
+  <!-- Top Accent Bar -->
+  <rect x="32" y="28" width="76" height="4" rx="2" fill="url(#accentGrad)"/>
+
+  <!-- Terminal Pill -->
+  <rect x="618" y="24" width="198" height="28" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <circle cx="634" cy="38" r="4" fill="#3FB950"/>
+  <text x="646" y="42" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500">@debugwithinimits</text>
+
+  <!-- Name -->
+  <text x="32" y="96" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.8">Parteek Joon</text>
+
+  <!-- Subtitle -->
+  <text x="32" y="132" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400">
+    AI Systems &amp; Full-Stack Engineer · Quantitative Platforms · LLM Tooling
+  </text>
+
+  <!-- Bottom Tagline Pill -->
+  <rect x="32" y="160" width="278" height="32" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="46" y="180" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">&gt;_</text>
+  <text x="70" y="180" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">debugging within limits.</text>
+
+  <!-- Decorative Code Nodes (Right) -->
+  <g opacity="0.85" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">
+    <rect x="576" y="156" width="76" height="26" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="593" y="173" fill="#58A6FF">Python</text>
+
+    <rect x="660" y="156" width="78" height="26" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="673" y="173" fill="#A371F7">AI / LLM</text>
+
+    <rect x="746" y="156" width="70" height="26" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="765" y="173" fill="#3FB950">C++</text>
+  </g>
+</svg>

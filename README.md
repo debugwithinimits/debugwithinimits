@@ -3,6 +3,9 @@
 </p>
 
 <p align="center">
+  <a href="https://debugwithinimits.github.io/portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Live_Site-1D4ED8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/search/results/all/?keywords=Parteek%20Joon" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Parteek%20Joon-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -52,7 +55,7 @@
 | **[compactlang](https://github.com/debugwithinimits/compactlang)** | Compact intermediate language & prompt optimizer saving **45%+ LLM tokens** with CLI, SDK, and benchmarks. | `Python` · `LLMs` |
 | **[quantplatform-investor-cloud](https://github.com/debugwithinimits/quantplatform-investor-cloud)** | Quantitative finance & investor analytics cloud platform with Python APIs and interactive UI. | `Python` · `Quant` |
 | **[V-Business-Intelligence](https://github.com/debugwithinimits/V-Business-Intelligence)** | Multi-agent AI business intelligence suite for finance, retrieval, and document processing. | `Python` · `Agents` |
-| **[portfolio](https://github.com/debugwithinimits/portfolio)** | Personal developer portfolio showcasing AI systems and full-stack builds. | `HTML` · `Frontend` |
+| **[portfolio](https://debugwithinimits.github.io/portfolio/)** | Minimalist editorial developer portfolio showcasing AI systems and case studies ([repo](https://github.com/debugwithinimits/portfolio)). | `React` · `TS` |
 
 ---
 
